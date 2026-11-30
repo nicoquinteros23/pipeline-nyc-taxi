@@ -11,6 +11,8 @@ El mes que elegimos es marzo 2025, comparado con marzo 2024. Las respuestas est�
 | Nicolás Quinteros | 53049 |
 | Josué Limo Muñoz | 58000 |
 
+> Aclaración: la diferencia en la cantidad de commits se debe a que, al inicio del proyecto, trabajamos los dos desde la computadora de Nicolás, ya que la de Josué se encontraba dañada. Una vez que Josué la recuperó, pudimos trabajar con normalidad.
+
 ## Cómo correrlo
 
 Hace falta: Python 3.12, Git, Docker Desktop y `make` (en Windows se instala con `winget install ezwinports.make`).
