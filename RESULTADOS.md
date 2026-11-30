@@ -39,7 +39,7 @@ LIMIT 10;
 | Union Sq | 110,036 | 94,612 | 16.3 |
 | East Village | 106,631 | 89,492 | 19.2 |
 
-**Interpretación:** De las 10 zonas con más viajes, 9 crecieron entre 1,3 % y 19,2 % respecto de marzo de 2024 y solo JFK Airport bajó (-0,8 %); Midtown Center encabeza con 175.034 viajes y East Village (+19,2 %) y Union Sq (+16,3 %) crecieron más que el total (+14,53 %).
+**Interpretación:** De las 10 zonas con más viajes, 9 crecieron entre 1,3 % y 19,2 % respecto de marzo de 2024 y solo JFK Airport bajó (-0,8 %); Midtown Center encabeza con 175.034 viajes y East Village (+19,2 %) y Union Sq (+16,3 %) crecieron más que el total (+14,53 %). Las zonas 264 (Unknown) y 265 (Outside of NYC) no se excluyen: la regla R10 solo las marca como advertencia. No entran al top 10 por volumen: la 264 queda en el puesto 61 con 7.044 viajes y la 265 en el 179 con 600, contra 106.631 del décimo. En total la R10 marcó 25.145 viajes en marzo de 2025 (31.084 en 2024), que siguen contando en todas las respuestas.
 
 ## Pregunta 2: Hora del día con mayor ingreso promedio por viaje (primera fila de cada año; se muestran las 3 primeras)
 
